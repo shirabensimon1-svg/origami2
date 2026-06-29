@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff402e">
+  <meta name="description" content="FOLDSCAPE — a three-day festival of paper, design, motion and folded worlds in Copenhagen.">
+  <title>FOLDSCAPE — Paper, Design & Motion Festival</title>
+  <link rel="stylesheet" href="style.css?v=31">
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="site-header" aria-label="Main navigation">
+    <a class="logo" href="#top" aria-label="FOLDSCAPE — home">
+      <img src="assets/foldscape-wordmark.png?v=2" alt="FOLDSCAPE">
+    </a>
+    <nav class="top-menu" aria-label="Festival sections">
+      <a href="#about">EVENT DETAILS</a>
+      <a href="#shop">SHOP</a>
+      <a href="#origami-me">ORIGAMI ME</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div id="p5-hero" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 id="hero-title">FOLDSCAPE<br>FESTIVAL</h1>
+        <p class="hero-description">A three-day festival of paper, design, motion and folded worlds in Copenhagen.</p>
+      </div>
+    </section>
+
+    <section class="manifesto paper-section" id="about">
+      <div class="section-number">01 / ABOUT</div>
+      <div class="manifesto-grid reveal">
+        <h2>DISCOVER WHAT’S<br>HIDDEN IN A<br><em>SIMPLE SHEET.</em></h2>
+        <div class="manifesto-copy">
+          <p class="large-copy">FOLDSCAPE is a three-day festival of paper, design, motion and folded worlds, taking place in Copenhagen.</p>
+          <p>The festival begins with a simple thought: a flat sheet is never just flat. It is only in its first stage. With one fold, it can become an object. With many folds, it can become a structure, a landscape, a movement, a visual system or an experience.</p>
+          <dl class="facts">
+            <div><dt>03</dt><dd>DAYS</dd></div>
+            <div><dt>18</dt><dd>EVENTS</dd></div>
+            <div><dt>01</dt><dd>SHEET TO BEGIN</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="event-details reveal" aria-label="Festival information">
+        <div><span>WHEN</span><strong>15—17 JUNE 2026</strong><p>09:00—18:00 daily</p></div>
+        <div><span>WHERE</span><strong>COPENHAGEN</strong><p>Denmark</p></div>
+        <div><span>WHAT</span><strong>18 LIVE EVENTS</strong><p>Workshops, talks, installations, exhibitions and performances.</p></div>
+        <div class="event-statement"><span>THE IDEA</span><p>A flat sheet is never just flat. It is an object, a structure, a landscape and an experience waiting to unfold.</p></div>
+      </div>
+    </section>
+
+    <section class="artists-section" id="artists">
+      <div class="section-head reveal">
+        <div class="section-number">02 / PEOPLE</div>
+        <h2>WHO FOLDS<br>REALITY?</h2>
+        <p>Three artists who turn a simple material into an idea you can step inside.</p>
+      </div>
+      <div class="artist-grid">
+        <article class="artist-card reveal" style="--accent:#ffcf00">
+          <div class="artist-image"><video autoplay muted loop playsinline preload="metadata" poster="assets/dancer.png" aria-label="Alon Barnea transformed into a moving origami portrait"><source src="assets/artist-fold-alon.webm" type="video/webm"></video></div>
+          <div class="artist-info"><h3>ALON BARNEA</h3><p>Choreographer · The Folded Body</p></div>
+        </article>
+        <article class="artist-card reveal" style="--accent:#00a68f">
+          <div class="artist-image split-image"><video autoplay muted loop playsinline preload="metadata" poster="assets/body-fold.png" aria-label="Mika Lavi transformed into a moving origami portrait"><source src="assets/artist-fold-mika.webm" type="video/webm"></video></div>
+          <div class="artist-info"><h3>MIKA LAVI</h3><p>Movement Artist · Body / Sheet</p></div>
+        </article>
+        <article class="artist-card reveal" style="--accent:#ff6caf">
+          <div class="artist-image"><video autoplay muted loop playsinline preload="metadata" poster="assets/person-tote.png" aria-label="Yaara Kidar transformed into a moving origami portrait"><source src="assets/artist-fold-yaara.webm" type="video/webm"></video></div>
+          <div class="artist-info"><h3>YAARA KIDAR</h3><p>Material Researcher · Tel Aviv</p></div>
+        </article>
+        <button class="artist-more reveal" type="button" disabled aria-label="View more people">
+          <span aria-hidden="true">+</span>
+          <small>VIEW MORE PEOPLE</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="events-section workshops-section paper-section" id="events">
+      <div class="section-number">03 / EVENTS</div>
+      <div class="workshops-intro reveal">
+        <h2 id="event-day-title">EVENTS ON<br>DAY 01.</h2>
+        <p id="event-day-date">15 JUNE · A full day of workshops, talks, performances and exhibitions.</p>
+      </div>
+      <div class="event-day-tabs reveal" role="tablist" aria-label="Choose an events day">
+        <button class="event-day-tab active" role="tab" aria-selected="true" data-event-day="1">DAY 01 <small>15.06</small></button>
+        <button class="event-day-tab" role="tab" aria-selected="false" data-event-day="2">DAY 02 <small>16.06</small></button>
+        <button class="event-day-tab" role="tab" aria-selected="false" data-event-day="3">DAY 03 <small>17.06</small></button>
+      </div>
+      <div class="workshop-list reveal" id="event-day-list" aria-live="polite"></div>
+    </section>
+
+    <section class="origami-section" id="origami-me">
+      <div class="section-head reveal">
+        <div class="section-number">04 / ORIGAMI ME</div>
+        <h2>YOU IN THE FOLD.</h2>
+        <p>Choose a fold, hold and drag it to move, then pinch with two fingers to expand or compress the layers and watch your image break apart with the 3D form.</p>
+      </div>
+      <div class="origami-experience reveal">
+        <div class="origami-stage" id="origami-stage">
+          <video id="origami-camera" muted playsinline aria-hidden="true"></video>
+          <canvas id="origami-canvas" width="960" height="640" aria-label="A live camera image mapped onto an interactive origami fold"></canvas>
+          <div class="camera-placeholder" id="camera-placeholder">
+            <span>◢</span><strong>YOUR CAMERA<br>GOES HERE</strong>
+          </div>
+          <div class="gesture-status"><i id="gesture-meter"></i><span id="gesture-label">HOLD + DRAG · PINCH TO EXPAND</span></div>
+        </div>
+        <div class="origami-controls">
+          <div class="fold-picker" role="group" aria-label="Choose a fold type">
+            <p>CHOOSE A FOLD</p>
+            <button class="fold-choice active" type="button" data-fold="spiral" aria-pressed="true">SPIRAL</button>
+            <button class="fold-choice" type="button" data-fold="stack" aria-pressed="false">STACK</button>
+            <button class="fold-choice" type="button" data-fold="fan" aria-pressed="false">FAN</button>
+          </div>
+          <button id="start-camera" class="camera-button">START CAMERA <span>●</span></button>
+          <button id="stop-camera" class="camera-button stop" disabled>STOP CAMERA <span>■</span></button>
+          <button id="save-origami" class="camera-button secondary" disabled>SAVE FRAME <span>↓</span></button>
+          <p id="camera-status">Camera access begins only after you press Start Camera. Stop Camera ends every active video track.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section paper-section" id="shop">
+      <div class="section-head reveal">
+        <div class="section-number">05 / SHOP</div>
+        <h2>TAKE A<br>FOLD HOME.</h2>
+        <p>Objects from the festival, made to keep moving after the paper settles.</p>
+      </div>
+      <div class="shop-grid">
+        <article class="shop-card reveal"><div class="shop-visual"><img src="assets/merch-notebook.png" alt="Red FOLDSCAPE notebook and matching shirt"></div><div><h3>FOLD NOTEBOOK</h3><p>120 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+        <article class="shop-card reveal"><div class="shop-visual"><img src="assets/merch-tote.png" alt="Colorful FOLDSCAPE festival tote bag"></div><div><h3>FOLDSCAPE TOTE</h3><p>180 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+        <article class="shop-card reveal"><div class="shop-visual"><img src="assets/merch-socks.png" alt="Colorful FOLDSCAPE patterned socks"></div><div><h3>FOLD SOCKS</h3><p>95 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+        <article class="shop-card reveal"><div class="shop-visual shop-visual-swap"><img src="assets/merch-sweatshirt-a.png" alt="Yellow FOLDSCAPE logo sweatshirt"><img class="shop-alt" src="assets/merch-sweatshirt-b.png" alt="Alternate view of the yellow FOLDSCAPE sweatshirt"></div><div><h3>LOGO SWEATSHIRT</h3><p>320 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+        <article class="shop-card reveal"><div class="shop-visual"><img src="assets/merch-tshirt.png" alt="Color-block FOLDSCAPE T-shirt"></div><div><h3>FOLD T-SHIRT</h3><p>240 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+        <article class="shop-card reveal"><div class="shop-visual"><img src="assets/merch-keychain.png" alt="Yellow folding FOLDSCAPE keychain"></div><div><h3>FOLDING KEYCHAIN</h3><p>90 DKK</p><button class="shop-add">ADD TO BAG +</button></div></article>
+      </div>
+    </section>
+
+    <section class="film-break" aria-label="A glimpse of the festival">
+      <video autoplay muted loop playsinline preload="auto"><source src="assets/featured-foldscape-web.mp4" type="video/mp4"></video>
+      <p>YOU WOULDN’T<br>EXPECT THIS<br>FROM PAPER.</p>
+    </section>
+
+    <section class="schedule-section" id="schedule">
+      <div class="section-head reveal">
+        <div class="section-number">06 / PROGRAM</div>
+        <h2>THREE DAYS.<br>ENDLESS FORMS.</h2>
+      </div>
+      <div class="day-tabs reveal" role="tablist" aria-label="Choose a festival day">
+        <button class="day-tab active" role="tab" aria-selected="true" data-day="1">DAY 01 <small>15.06</small></button>
+        <button class="day-tab" role="tab" aria-selected="false" data-day="2">DAY 02 <small>16.06</small></button>
+        <button class="day-tab" role="tab" aria-selected="false" data-day="3">DAY 03 <small>17.06</small></button>
+      </div>
+      <div class="schedule-list reveal" id="schedule-list" aria-live="polite"></div>
+    </section>
+
+    <section class="gallery-section" aria-label="Festival gallery">
+      <div class="gallery-track">
+        <figure><img src="assets/hall-pattern.png" alt="Festival hall with colorful folded-paper seating"><figcaption>SPACE / 01</figcaption></figure>
+        <figure><img src="assets/tickets.png" alt="Printed invitations in the festival colors"><figcaption>IDENTITY / 02</figcaption></figure>
+        <figure><img src="assets/person-tote.png" alt="A person holding a Foldscape tote"><figcaption>MATERIAL / 03</figcaption></figure>
+        <figure><img src="assets/keychain.png" alt="A folding Foldscape keychain"><figcaption>GESTURE / 04</figcaption></figure>
+        <figure><video autoplay muted loop playsinline preload="metadata"><source src="assets/festival-motion-02-web.mp4" type="video/mp4"></video><figcaption>MOTION / 05</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="tickets-section" id="tickets">
+      <div class="ticket-copy reveal">
+        <div class="section-number">07 / TICKETS</div>
+        <h2>THE SHEET<br>AWAITS.</h2>
+        <p>Day tickets, a three-day festival pass and separate workshop registration. Exhibitions are free to enter.</p>
+        <button class="big-button js-open-dialog"><span>GET YOUR TICKET</span><b aria-hidden="true">↘</b></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#top"><img src="assets/foldscape-wordmark.png?v=2" alt="FOLDSCAPE"></a>
+    <div><p>15—17 JUNE 2026</p><p>COPENHAGEN, DENMARK</p></div>
+    <div><a href="mailto:hello@foldscape.co.il">hello@foldscape.co.il</a><a href="#">Instagram ↗</a></div>
+    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <dialog id="ticket-dialog">
+    <button class="dialog-close" aria-label="Close">×</button>
+    <p class="eyebrow">FOLDSCAPE / REGISTER</p>
+    <h2>YOUR NEXT FORM<br>STARTS HERE.</h2>
+    <form id="ticket-form">
+      <label>FULL NAME<input name="name" autocomplete="name" required></label>
+      <label>EMAIL<input name="email" type="email" autocomplete="email" required></label>
+      <label>TICKET TYPE<select name="ticket"><option>FULL FESTIVAL PASS</option><option>DAY TICKET</option><option>SINGLE WORKSHOP</option></select></label>
+      <button type="submit" class="big-button"><span>SAVE MY SPOT</span><b>↘</b></button>
+    </form>
+    <div class="form-success" hidden><b>YOU'RE IN!</b><p>Payment details are on their way to your inbox.</p></div>
+  </dialog>
+
+  <script src="assets/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
+  <script src="script.js?v=31"></script>
+</body>
+</html>
